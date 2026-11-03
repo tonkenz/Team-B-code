@@ -152,13 +152,14 @@ bool buttonR1pressed = false;
 // User control function
 void usercontrol(void) {
   bool slowModeActive = false;
+  const double DRIVER_SPEED_FACTOR = 1;
 
   while (true) {
 
     // ========== DRIVE CONTROL ========== //
     //arcade drive control
-    double forward = Controller.Axis3.position() * 0.8; // forward/backward, change multiplier for sensitivity
-    double turn = Controller.Axis1.position() * 0.8;
+    double forward = Controller.Axis3.position() * 0.6; // forward/backward, change multiplier for sensitivity
+    double turn = Controller.Axis1.position() * 0.6;
     
     // tank drive control
     // double forward = (Controller.Axis3.position() + Controller.Axis2.position()) / 2; // forward/backward, change multiplier for sensitivity
@@ -171,20 +172,25 @@ void usercontrol(void) {
     // Convert to voltage (+-12000 mV)
     double leftVoltage = (forward + turn) * 100;
     double rightVoltage = (forward - turn) * 100;
+    double leftPower  = forward + turn;
+    double rightPower = forward - turn;
 
-    // limmit :D
-    if (leftVoltage > 12000)
-        leftVoltage = 12000;
-    if (leftVoltage < -12000)
-        leftVoltage = -12000;
-    if (rightVoltage > 12000)
-        rightVoltage = 12000;
-    if (rightVoltage < -12000)
-        rightVoltage = -12000;
+    spinLeftDT(leftPower * DRIVER_SPEED_FACTOR);
+    spinRightDT(rightPower * DRIVER_SPEED_FACTOR);
+
+    // // limmit :D
+    // if (leftVoltage > 12000)
+    //     leftVoltage = 12000;
+    // if (leftVoltage < -12000)
+    //     leftVoltage = -12000;
+    // if (rightVoltage > 12000)
+    //     rightVoltage = 12000;
+    // if (rightVoltage < -12000)
+    //     rightVoltage = -12000;
         
-    // Drive motors (direction, side of dt, voltage units)
-    leftDrive.spin(vex::forward, leftVoltage, voltageUnits::mV);
-    rightDrive.spin(vex::forward, rightVoltage, voltageUnits::mV);
+    // // Drive motors (direction, side of dt, voltage units)
+    // leftDrive.spin(vex::forward, leftVoltage, voltageUnits::mV);
+    // rightDrive.spin(vex::forward, rightVoltage, voltageUnits::mV);
 
     // if (Controller.ButtonA.pressing()){
     //   intakeMotor.spin(forward, 80, percent);
