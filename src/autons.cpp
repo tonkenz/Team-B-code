@@ -11,6 +11,12 @@ using namespace vex;
 void rightAuton() {
   
   // drive Chassis(3.25, 4.0/3, leftDrive, rightDrive, LiftMotors, PORT5);
+  //forwardsToPoint(double targetX, double targetY, double turnTolerance, double turnkP, double turnkI, double turnkD, double driveTolerance, double drivekP, double drivekI, double drivekD) {
+  //drive(double WheelDiameter, double GearRatio, double startX, double startY, double startAngle, vex::motor_group driveLeft, vex::motor_group driveRight, vex::motor_group LiftMotors, int inertialPort) :
+
+  drive Chassis(3.25, 4.0/3, 0, 0, 0, leftDrive, rightDrive, LiftMotors, PORT5);
+  Chassis.forwardsToPoint(24, 24, 0.5, 0.5, 0.0, 0.0, 1, 2, 0.0, 0.0);
+
   // Chassis.driveDistance(48, 1, 5, 0, 0);
   // Chassis.turnAngle(-90, 1, 0.5, 0, 0);
 
