@@ -14,8 +14,8 @@ void rightAuton() {
   //forwardsToPoint(double targetX, double targetY, double turnTolerance, double turnkP, double turnkI, double turnkD, double driveTolerance, double drivekP, double drivekI, double drivekD) {
   //drive(double WheelDiameter, double GearRatio, double startX, double startY, double startAngle, vex::motor_group driveLeft, vex::motor_group driveRight, vex::motor_group LiftMotors, int inertialPort) :
 
-  drive Chassis(3.25, 4.0/3, 0, 0, 0, leftDrive, rightDrive, LiftMotors, PORT5);
-  Chassis.forwardsToPoint(24, 24, 0.5, 0.5, 0.0, 0.0, 1, 2, 0.0, 0.0);
+  // drive Chassis(3.25, 4.0/3, 0, 0, 0, leftDrive, rightDrive, LiftMotors, PORT5);
+  // Chassis.forwardsToPoint(24, 24, 0.5, 0.5, 0.0, 0.0, 1, 2, 0.0, 0.0);
 
   // Chassis.driveDistance(48, 1, 5, 0, 0);
   // Chassis.turnAngle(-90, 1, 0.5, 0, 0);
@@ -25,19 +25,14 @@ void rightAuton() {
 
 
     // 20 point
-    // drive Chassis(3.25, 4.0/3, leftDrive, rightDrive, LiftMotors, PORT14);
-    // lift lift(PORT10, PORT1, Brain.ThreeWirePort.H);
-    // ClawPiston.set(false);
-    // Chassis.driveDistance(4, 0.1, 6, 0.001, 0.05);
-    // Chassis.driveDistance(-5, 0.1, 6, 0.001, 0.05);
-    // Chassis.driveDistance(5, 0.1, 6, 0.001, 0.05);
-    // Chassis.driveDistance(-48, 1, 2, 0.01, 0.1);
-    // LiftMotors.setVelocity(100, percent);
-    // LiftMotors.spinFor(reverse, 300, degrees, false); 
-    // LiftMotors.spinFor(forward, 300, degrees, false);
-    // Chassis.turnAngle(-50, 0.5, 0.5, 0.001, 0);
-    // Chassis.driveDistance(37, 1, 2, 0.01, 0.1);
-    // ClawPiston.set(true);
+    drive Chassis(3.25, 4.0/3, leftDrive, rightDrive, LiftMotors, PORT19);
+    lift lift(PORT20, PORT11, Brain.ThreeWirePort.A);
+    toggle.spinFor(forward, 1000, degrees);
+    // Chassis.driveDistance(48, 0.1, 5, 1, 0.3);
+    // Chassis.driveDistance(-48, 0.1, 5, 1, 0.3);
+    LiftMotors.spinFor(forward, 1000, degrees); 
+    Chassis.turnAngle(-45, 0.5, 0.5, 0, 0);
+
     /*
     
     

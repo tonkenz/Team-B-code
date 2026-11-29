@@ -89,8 +89,6 @@ void pre_auton(void) {
 
   // All activities that occur before the competition starts
   // Example: clearing encoders, setting servo positions, ...
-
-
   vexcodeInit();
   autonSelector selector(1, 3);
   selector.chooseAuton();
@@ -234,6 +232,12 @@ void usercontrol(void) {
       ClawPiston.set(false);
     }
     
+    if (Controller.ButtonUp.pressing()){
+      toggle.spin(vex::forward, 9000, voltageUnits::mV);
+    }
+    else{
+      toggle.stop(hold);
+    }
     // if(Controller.ButtonR1.pressing()){
     //   ClawPiston.set(false);
     // }
