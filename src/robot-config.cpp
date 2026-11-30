@@ -34,7 +34,7 @@ motor Lift2(PORT20, gearSetting::ratio6_1, true); //Lift motor
 digital_out ClawPiston(Brain.ThreeWirePort.A);
 digital_out SingleActingPiston(Brain.ThreeWirePort.B);
 
-motor Toggle(PORT7, ratio6_1, false);
+motor toggle(PORT7, ratio6_1, false);
 // motor intakeMotor(PORT14, ratio18_1, false);
 // motor middleIntakeMotor(PORT13, ratio18_1, true);
 // motor  bottomIntakeMotor(PORT12, ratio18_1, false); 

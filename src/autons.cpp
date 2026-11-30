@@ -27,12 +27,19 @@ void rightAuton() {
     // 20 point
     drive Chassis(3.25, 4.0/3, leftDrive, rightDrive, LiftMotors, PORT19);
     lift lift(PORT20, PORT11, Brain.ThreeWirePort.A);
-    toggle.spinFor(forward, 1000, degrees);
-    // Chassis.driveDistance(48, 0.1, 5, 1, 0.3);
+    toggle.setVelocity(100, percent);
+    LiftMotors.setVelocity(100, percent);
+    toggle.spinFor(forward, 400, degrees);
     // Chassis.driveDistance(-48, 0.1, 5, 1, 0.3);
-    LiftMotors.spinFor(forward, 1000, degrees); 
-    Chassis.turnAngle(-45, 0.5, 0.5, 0, 0);
-
+    LiftMotors.spinFor(reverse, 600, degrees); 
+    Chassis.turnAngle(-39, 0.5, 0.6, 0, 0);
+    Chassis.driveDistance(15, 0.1, 4, 1, 0.3);
+    LiftMotors.spinFor(forward, 600, degrees);
+    ClawPiston.set(false);
+    Chassis.driveDistance(-15, 0.1, 4, 1, 0.3);
+    Chassis.turnAngle(-27, 0.5, 0.5, 0, 0);
+    Chassis.driveDistance(33, 0.1, 5, 1, 0.3);
+    ClawPiston.set(true);
     /*
     
     
@@ -122,6 +129,7 @@ void rightAuton() {
 }
 
 void leftAuton() {
+      Chassis.driveDistance(15, 0.1, 4, 1, 0.3);
 // 20 pionts
 // drive Chassis(3.25, 4.0/3, leftDrive, rightDrive, LiftMotors, PORT14);
 // ClawPiston.set(false);
