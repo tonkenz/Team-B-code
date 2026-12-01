@@ -233,10 +233,12 @@ void usercontrol(void) {
     }
     
     if (Controller.ButtonUp.pressing()){
-      toggle.spin(vex::forward, 9000, voltageUnits::mV);
+      rightToggle.spin(vex::forward, 9000, voltageUnits::mV);
+      leftToggle.spin(vex::forward, 9000, voltageUnits::mV);
     }
     else{
-      toggle.stop(hold);
+      rightToggle.stop(hold);
+      leftToggle.stop(hold);
     }
     // if(Controller.ButtonR1.pressing()){
     //   ClawPiston.set(false);

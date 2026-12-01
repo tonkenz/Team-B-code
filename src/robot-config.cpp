@@ -16,25 +16,26 @@ using namespace vex;
 
 brain Brain;
 controller Controller(controllerType::primary);
-motor LB(PORT1, ratio6_1, true); //Left Back Motor
-motor LM(PORT2, ratio18_1, false); //Left Middle Motor
-motor LF(PORT3, ratio6_1, true); //Left Front Motor
-motor RB(PORT10, ratio6_1, false); //Right Back Motor
-motor RM(PORT9, ratio18_1, true); //Right Middle Motor 
-motor RF(PORT8, ratio6_1, false); //Right Front Motor
+motor LB(PORT11, ratio6_1, true); //Left Back Motor
+motor LM(PORT12, ratio18_1, false); //Left Middle Motor
+motor LF(PORT13, ratio6_1, true); //Left Front Motor
+motor RB(PORT20, ratio6_1, false); //Right Back Motor
+motor RM(PORT19, ratio18_1, true); //Right Middle Motor 
+motor RF(PORT18, ratio6_1, false); //Right Front Motor
 
 
 motor_group leftDrive(LB, LM, LF);
 motor_group rightDrive(RB, RM, RF);
 motor_group LiftMotors(Lift1, Lift2);
 
-motor Lift1(PORT11, gearSetting::ratio6_1, false); //Lift motor
-motor Lift2(PORT20, gearSetting::ratio6_1, true); //Lift motor
+motor Lift1(PORT17, gearSetting::ratio6_1, true); //Lift motor
+motor Lift2(PORT14, gearSetting::ratio6_1, false); //Lift motor
 
 digital_out ClawPiston(Brain.ThreeWirePort.A);
 digital_out SingleActingPiston(Brain.ThreeWirePort.B);
 
-motor toggle(PORT7, ratio6_1, false);
+motor rightToggle(PORT16, ratio18_1, true);
+motor leftToggle(PORT15, ratio18_1, false);
 // motor intakeMotor(PORT14, ratio18_1, false);
 // motor middleIntakeMotor(PORT13, ratio18_1, true);
 // motor  bottomIntakeMotor(PORT12, ratio18_1, false); 
