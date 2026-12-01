@@ -34,15 +34,15 @@ motor Lift2(PORT14, gearSetting::ratio6_1, false); //Lift motor
 digital_out ClawPiston(Brain.ThreeWirePort.A);
 digital_out SingleActingPiston(Brain.ThreeWirePort.B);
 
-motor rightToggle(PORT16, ratio18_1, true);
-motor leftToggle(PORT15, ratio18_1, false);
+motor rightToggle(PORT16, ratio18_1, false);
+motor leftToggle(PORT15, ratio18_1, true);
 // motor intakeMotor(PORT14, ratio18_1, false);
 // motor middleIntakeMotor(PORT13, ratio18_1, true);
 // motor  bottomIntakeMotor(PORT12, ratio18_1, false); 
 
 // motor_group intakeMotors(intakeMotor, middleIntakeMotor, bottomIntakeMotor);
 
-inertial InertialSensor(PORT19);
+inertial InertialSensor(PORT2);
 
 // motor toggle(PORT8);
 
@@ -50,10 +50,9 @@ inertial InertialSensor(PORT19);
 
 void vexcodeInit() {
   InertialSensor.calibrate();
-  ClawPiston.set(true); // closed
   SingleActingPiston.set(false); // off
   while (InertialSensor.isCalibrating()) {
     task::sleep(100);
   }
-  Controller.rumble("._._._._._._._._.");
+  Controller.rumble("(._.)");
 }

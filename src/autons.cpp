@@ -18,24 +18,25 @@ void rightAuton() {
   // drive Chassis(3.25, 4.0/3, 0, 0, 0, leftDrive, rightDrive, LiftMotors, PORT5);
   // Chassis.forwardsToPoint(24, 24, 0.5, 0.5, 0.0, 0.0, 1, 2, 0.0, 0.0);
 
+
   //wall
-    drive Chassis(3.25, 4.0/3, leftDrive, rightDrive, LiftMotors, PORT19);
+    drive Chassis(3.25, 4.0/3, leftDrive, rightDrive, LiftMotors, PORT2);
     lift lift(PORT20, PORT11, Brain.ThreeWirePort.A);
     rightToggle.setVelocity(100, percent);
     LiftMotors.setVelocity(100, percent);
     rightToggle.spinFor(forward, 400, degrees);
     LiftMotors.spinFor(reverse, 600, degrees); 
-    Chassis.turnAngle(-24, 0.5, 2, 0, 0);
+    Chassis.turnAngle(-24, 0.5, 0.5, 0, 0);
     Chassis.driveDistance(32, 0.1, 4, 1, 0.3);
     LiftMotors.spinFor(forward, 400, degrees);
-    ClawPiston.set(false);
+    ClawPiston.set(true);
     Chassis.driveDistance(-6, 0.1, 3, 1, 0.3);
     LiftMotors.spinFor(forward, 200, degrees);
     Chassis.turnAngle(68, 0.5, 0.5, 0, 0);
     Chassis.driveDistance(8, 0.1, 3, 1, 0.3);
     Chassis.turnAngle(5, 0.5, 0.5, 0, 0);
     Chassis.driveDistance(8, 0.1, 2, 1, 0.3);
-    ClawPiston.set(true);
+    ClawPiston.set(false);
     LiftMotors.spinFor(reverse, 1000, degrees);
     Chassis.driveDistance(-10, 0.1, 5, 1, 0.3);
 
