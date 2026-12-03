@@ -28,7 +28,7 @@ void autonSelector::chooseAuton() {
 
   while (true) {
 
-    if(Controller.ButtonY.pressing()) {
+    if(Controller.ButtonA.pressing()) {
       break;
     }
   

@@ -18,6 +18,7 @@ using namespace std::chrono;
 #include "util.h"
 #include "drive.h"
 #include "intake.h"
+#include "autons.h"
 
 using namespace vex;
 using namespace std;

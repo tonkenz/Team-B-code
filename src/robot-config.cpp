@@ -50,7 +50,6 @@ inertial InertialSensor(PORT2);
 
 void vexcodeInit() {
   InertialSensor.calibrate();
-  SingleActingPiston.set(false); // off
   while (InertialSensor.isCalibrating()) {
     task::sleep(100);
   }
