@@ -9,6 +9,7 @@
 using namespace vex;
 void rightAuton() {
 
+
     drive Chassis(3.25, 4.0/3, leftDrive, rightDrive, LiftMotors, PORT2);
     lift lift(PORT20, PORT11, Brain.ThreeWirePort.A);
     rightToggle.setVelocity(100, percent); 
@@ -43,20 +44,112 @@ void skillsAuton() {
 //   ClawPiston.set(false);
 //   return true;
 // }
-    drive Chassis(3.25, 4.0/3, leftDrive, rightDrive, LiftMotors, PORT2);
+// drive Chassis(3.25, 4.0/3, leftDrive, rightDrive, LiftMotors, PORT2);
+//     lift lift(PORT20, PORT11, Brain.ThreeWirePort.A);
+//     //Chassis.driveDistance(48, 0.1, 3, 1, 0.1);
+//     rightToggle.setVelocity(100, percent); 
+//     LiftMotors.setVelocity(100, percent);
+//     rightToggle.spinFor(forward, 300, degrees);
+//     LiftMotors.spinFor(reverse, 600, degrees, false); 
+//     Chassis.turnAngle(-25, 0.5, 0.5, 0, 0); 
+//     Chassis.driveDistance(40, 0.1, 3, 1, 0.1);
+//     LiftMotors.spinFor(forward, 600, degrees);
+//     ClawPiston.set(true);
+//     Chassis.driveDistance(-6, 0.5, 3, 0, 0);
+//     Chassis.turnAngle(-55, 0.5, 0.5, 0, 0);
+//     Chassis.driveDistance(25, 0.1, 3, 1, 0.1);
+//     Chassis.turnAngle(-83, 0.5, 0.5, 0, 0);
+//     Chassis.driveDistance(-62, 0.1, 3, 1, 0.1);//the backward in to wall before matchload`
+//     Chassis.driveDistance(6, 0.1, 3, 1, 0.1);//backward from the wall before turning
+//     Chassis.turnAngle(-90, 0.5, 0.5, 0, 0);//THE ANGLE
+//     Chassis.driveDistance(30, 0.1, 3, 1, 0.1);//go to the matchloader
+//     ClawPiston.set(false);
+//     Chassis.driveDistance(-15, 0.1, 3, 1, 0.1);
+//     LiftMotors.spinFor(reverse, 1000, degrees, false);
+//     Chassis.turnAngle(85 , 0.5, 0.5, 0, 0);
+//     Chassis.driveDistance(40, 0.1, 3, 1, 0.1); 
+//     LiftMotors.spinFor(forward, 1000, degrees);
+//     ClawPiston.set(true);
+//     Chassis.driveDistance(-20, 0.1, 3, 1, 0.1);
+//     Chassis.turnAngle(-135, 0.5, 0.5, 0, 0);
+//     Chassis.driveDistance(-55, 0.1, 3, 1, 0.1);
+
+
+
+
+
+   drive Chassis(3.25, 4.0/3, leftDrive, rightDrive, LiftMotors, PORT2);
     lift lift(PORT20, PORT11, Brain.ThreeWirePort.A);
+    //Chassis.driveDistance(48, 0.1, 3, 1, 0.1);
     rightToggle.setVelocity(100, percent); 
     LiftMotors.setVelocity(100, percent);
-    rightToggle.spinFor(forward, 400, degrees);
-    LiftMotors.spinFor(reverse, 600, degrees); 
-    Chassis.driveDistance(14, 0.1, 4, 1, 0.3);
-    LiftMotors.spinFor(forward, 300, degrees);
+    rightToggle.spinFor(forward, 300, degrees);
+    LiftMotors.spinFor(reverse, 600, degrees, false); 
+    Chassis.driveDistance(16, 0.1, 3, 1, 0.1);
+    LiftMotors.spinFor(forward, 500, degrees);
     ClawPiston.set(true);
-    Chassis.driveDistance(-10, 0.1, 4, 1, 0.3);
-    // Chassis.turnAngle(-45, 0.5, 0.5, 0, 0);
-    Chassis.driveDistance(21, 0.1, 4, 1, 0.3);
-    Chassis.turnAngle(90, 0.5, 0.5, 0, 0);
-    Chassis.driveDistance(18, 0.1, 4, 1, 0.3);
+    Chassis.driveDistance(-6, 0.5, 3, 0, 0);
+    Chassis.turnAngle(-50, 0.5, 0.4, 0, 0);
+    Chassis.driveDistance(25, 0.1, 3, 1, 0.1);
+    Chassis.turnAngle(-83, 0.5, 0.4, 0, 0);
+    Chassis.driveDistance(-60, 0.1, 3, 1, 0.1);//the backward in to wall before matchload`
+    Chassis.driveDistance(6, 0.1, 3, 1, 0.1);//backward from the wall before turning
+    Chassis.turnAngle(-92, 0.5, 0.4, 0, 0);//THE ANGLE
+    Chassis.driveDistance(28, 0.1, 3, 1, 0.1);//go to the matchloader
+    ClawPiston.set(false);
+    Chassis.driveDistance(-17, 0.1, 3, 1, 0.1);
+    LiftMotors.spinFor(reverse, 1000, degrees, false);
+    Chassis.turnAngle(85 , 0.5, 0.4, 0, 0);
+    Chassis.driveDistance(40, 0.1, 3, 1, 0.1); 
+    LiftMotors.spinFor(forward, 1000, degrees);
+    ClawPiston.set(true);
+    Chassis.driveDistance(-20, 0.1, 3, 1, 0.1);
+    Chassis.turnAngle(-135, 0.5, 0.6, 0, 0);
+    Chassis.driveDistance(-65, 0.1, 3, 1, 0.1);
+
+
+    // Chassis.driveDistance(50, 0.1, 3, 1, 0.1);
+    // Chassis.driveDistance(-40, 0.1, 3, 1, 0.1);
+    // LiftMotors.spinFor(forward, 300, degrees, false);
+    // Chassis.turnAngle(-85, 0.5, 0.5, 0, 0);
+    // Chassis.driveDistance(12, 0.1, 3, 1, 0.1);
+    // ClawPiston.set(false);
+    // Chassis.driveDistance(-12, 0.1, 3, 1, 0.1);
+    // Chassis.turnAngle(85, 0.5, 0.5, 0, 0);
+    // Chassis.driveDistance(40, 0.1, 3, 1, 0.1);
+    // LiftMotors.spinFor(forward, 1000, degrees);
+
+
+     
+
+
+
+    // Chassis.driveDistance(-6, 0.1, 4, 1, 0.3);
+    // Chassis.turnAngle(50, 0.5, 0.5, 0, 0);
+    // Chassis.driveDistance(30, 0.1, 4, 1, 0.3);
+    // Chassis.turnAngle(-30, 0.5, 0.5, 0, 0);
+    // Chassis.driveDistance(30, 0.1, 4, 1, 0.3);
+    // Chassis.turnAngle(100, 0.5, 0.6, 0, 0.001);
+    // Chassis.driveDistance(10, 0.1, 4, 1, 0.3);
+    // // ClawPiston.set(false);
+    // Chassis.driveDistance(-20, 0.1, 4, 0.01, 0.3);
+
+    // Chassis.turnAngle(85, 0.5, 0., 0, 0);
+    // Chassis.driveDistance(35, 0.1, 4, 1, 0.3);
+    // LiftMotors.spinFor(forward, 800, degrees);
+    // // ClawPiston.set(true);
+    // LiftMotors.spinFor(reverse, 1000, degrees, false);
+    // Chassis.turnAngle(85, 0.5, 0., 0, 0);
+    // Chassis.driveDistance(35, 0.1, 4, 1, 0.3);
+    // LiftMotors.spinFor(forward, 800, degrees);
+    // // ClawPiston.set(true);
+
+    
+    // Chassis.driveDistance(-30, 0.1, 4, 1, 0.3);
+    // // Chassis.turnAngle(-45, 0.5, 0.5, 0, 0);
+    // Chassis.driveDistance(21, 0.1, 4, 1, 0.3);
+    // Chassis.turnAngle(90, 0.5, 0.5, 0, 0);
+    // Chassis.driveDistance(18, 0.1, 4, 1, 0.3);
 
     // vex::thread closeClawThread(closeClaw);
 //random stuff

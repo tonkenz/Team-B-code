@@ -158,7 +158,7 @@ void usercontrol(void) {
     // ========== DRIVE CONTROL ========== //
     //arcade drive control
     double forward = Controller.Axis3.position() * 0.6; // forward/backward, change multiplier for sensitivity
-    double turn = Controller.Axis1.position() * 0.6;
+    double turn = Controller.Axis1.position() * 0.4;
     
     // tank drive control
     // double forward = (Controller.Axis3.position() + Controller.Axis2.position()) / 2; // forward/backward, change multiplier for sensitivity
