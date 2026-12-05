@@ -91,7 +91,7 @@ void skillsAuton() {
     Chassis.driveDistance(-6, 0.5, 3, 0, 0);
     Chassis.turnAngle(-50, 0.5, 0.4, 0, 0);
     Chassis.driveDistance(25, 0.1, 3, 1, 0.1);
-    Chassis.turnAngle(-84, 0.5, 0.4, 0, 0);
+    Chassis.turnAngle(-85, 0.5, 0.4, 0, 0);
     Chassis.driveDistance(-61, 0.1, 3, 1, 0.1);//the backward in to wall before matchload`
     Chassis.driveDistance(6, 0.1, 3, 1, 0.1);//backward from the wall before turning
     Chassis.turnAngle(-94, 0.5, 0.4, 0, 0);//THE ANGLE
@@ -105,18 +105,19 @@ void skillsAuton() {
     LiftMotors.spinFor(forward, 1000, degrees);
     ClawPiston.set(true);
     Chassis.driveDistance(-40, 0.1, 3, 1, 0.1);
-    Chassis.turnAngle(-90, 0.5, 0.4, 0, 0);
-    Chassis.driveDistance(19, 0.1, 3, 1, 0.1);
+    Chassis.turnAngle(-89, 0.5, 0.4, 0, 0);
+    Chassis.driveDistance(17, 0.1, 3, 1, 0.1);
     ClawPiston.set(false);
     LiftMotors.spinFor(reverse, 100, degrees, false);
     Chassis.driveDistance(-19, 0.1, 3, 1, 0.1);
-    LiftMotors.spinFor(reverse, 2000, degrees, false);
-    Chassis.turnAngle(85 , 0.5, 0.4, 0, 0);
-    Chassis.driveDistance(40, 0.1, 3, 1, 0.1); 
+    LiftMotors.spinFor(reverse, 1500, degrees, false);
+    Chassis.turnAngle(89 , 0.5, 0.4, 0, 0);
+    Chassis.driveDistance(43, 0.1, 1, 1, 0.1); 
     LiftMotors.spinFor(forward, 1000, degrees);
+    ClawPiston.set(true);
     Chassis.driveDistance(-20, 0.1, 3, 1, 0.1);
     Chassis.turnAngle(-135, 0.5, 0.5, 0, 0);
-    Chassis.driveDistance(-65, 0.1, 3, 1, 0.1);
+    Chassis.driveDistance(-65, 0.1, 2, 1, 0.1);
 
 
 
