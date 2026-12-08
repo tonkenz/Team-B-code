@@ -19,6 +19,13 @@ void rightAuton() {
     Chassis.driveDistance(16, 0.1, 4, 1, 0.3);
     LiftMotors.spinFor(forward, 300, degrees);
     ClawPiston.set(true);
+    //Chassis.driveDistance(-5, 0.1, 4, 1, 0.3);
+    //Chassis.turnAngle(-90,0.5, 0.4, 0, 0);
+    //Chassis.driveDistance(5, 0.1, 4, 1, 0.3);
+    // Chassis.turnAngle(-90, 0.5, 0.4, 0, 0);
+    // Chassis.driveDistance(24, 0.1, 2, 1, 0.3);
+    // ClawPiston.set(false)
+    
 }
 void leftAuton() {
     drive Chassis(3.25, 4.0/3, leftDrive, rightDrive, LiftMotors, PORT2);
@@ -27,9 +34,10 @@ void leftAuton() {
     LiftMotors.setVelocity(100, percent);
     leftToggle.spinFor(forward, 400, degrees);
     LiftMotors.spinFor(reverse, 600, degrees); 
-    Chassis.driveDistance(14, 0.1, 4, 1, 0.3);
+    Chassis.driveDistance(19, 0.1, 4, 1, 0.3);
     LiftMotors.spinFor(forward, 300, degrees);
     ClawPiston.set(true);
+    Chassis.driveDistance(-5, 0.1, 4, 1, 0.3);
 } 
 
 
